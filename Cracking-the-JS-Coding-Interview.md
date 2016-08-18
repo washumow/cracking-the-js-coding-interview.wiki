@@ -6,52 +6,52 @@ that I have used while Interviewing new members on a separate folder.
 ##Topics Overview
 
 1. JavaScript
-..* APIs
-..* OOP
-..* Code testing
-..* Edge Cases
- 2. Algorithms
- ..* Sorting
- ..* Divide and Conquer
- ..* Dynamic Programing
- ..* Recursion
- ..* Greedy
- ..* Dijkstra
- ..* A*
- 3. Sorting
- ..* Insertion sort
- ..* Radix
- ..* Quicksort
- ..* Mergesort
- ..* Heapsort
- 4. Data Structure
- ..* Arrays
- ..* Linked List
- ..* Stack
- ..* Queue
- ..* Hash map
- ..* Dictionary
- ..* Trees
- ..* Binary Trees
- ..* Heap
- ..* Graph
+ - APIs
+ - OOP
+ - Code testing
+ - Edge Cases
+2. Algorithms
+ - Sorting
+ - Divide and Conquer
+ - Dynamic Programing
+ - Recursion
+ - Greedy
+ - Dijkstra
+ - A*
+3. Sorting
+ - Insertion sort
+ - Radix
+ - Quicksort
+ - Mergesort
+ - Heapsort
+4. Data Structure
+ - Arrays
+ - Linked List
+ - Stack
+ - Queue
+ - Hash map
+ - Dictionary
+ - Trees
+ - Binary Trees
+ - Heap
+ - Graph
 5. Math
-..* Probability
-..* Combinatorial
+ - Probability
+ - Combinatorial
 6. Graphs
-..* Distance
-..* Search
-..* Connectivity
-..* Cycle Detection
-..* Depth First
-..* Breadth First
+ - Distance
+ - Search
+ - Connectivity
+ - Cycle Detection
+ - Depth First
+ - Breadth First
 7. Web
-..* Web Security Issues
-..* DOM Manipulation
-..* CSS Manipulation
-..* DOM Event Handling
-..* XHR & HTTP Headers
-..* Closures
+ - Web Security Issues
+ - DOM Manipulation
+ - CSS Manipulation
+ - DOM Event Handling
+ - XHR & HTTP Headers
+ - Closures
 8. Problems
-..* Cracking the coding interview
+ - Cracking the coding interview
 
